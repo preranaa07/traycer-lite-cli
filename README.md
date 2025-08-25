@@ -16,7 +16,7 @@ Runs fully from the command line.
 🚀 Installation
 
 Clone the repository:
-git clone https://github.com/your-username/traycer-lite-cli.git
+git clone https://github.com/preranaa07/traycer-lite-cli.git
 
 cd traycer-lite-cli
 
@@ -65,16 +65,13 @@ traycer-lite-cli/
 │── README.md # Project documentation
 │── package.json
 
-📸 Demo Videos
+📸 Demo Video
 
-Video 1: Running a simple echo hello task.
-
-Video 2: Running a slightly more complex task (e.g., create a todo list).
-
-(Provide links after uploading videos to Google Drive / Loom / YouTube.)
+https://drive.google.com/file/d/1SUmyQpecgw9vq82OsEpRIaVz9Sl-GcHR/view?usp=sharing
 
 🔗 Submission
 
-Codebase URL: [Paste your GitHub repo link here]
 
-Demo Video URL(s): [Paste video links here]
+Codebase URL: https://github.com/preranaa07/traycer-lite-cli.git
+
+Demo Video URL: https://drive.google.com/file/d/1SUmyQpecgw9vq82OsEpRIaVz9Sl-GcHR/view?usp=sharing
